@@ -4,7 +4,7 @@ An immersive Virtual Reality laboratory developed using **Unity**, **Blender**, 
 
 ---
 
-## Project Overview
+## Project Overview !
 
 This project aims to improve practical engineering education by providing a virtual laboratory where users can interact with a digital twin of a Uniaxial Testing Machine. It minimizes dependence on physical laboratory infrastructure while enhancing accessibility and learning through immersive Virtual Reality.
 
