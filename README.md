@@ -10,7 +10,7 @@ This project aims to improve practical engineering education by providing a virt
 
 ---
 
-## Features
+## Features !
 
 - Immersive Virtual Reality laboratory experience
 - Interactive Uniaxial Testing Machine (UTM) simulation
